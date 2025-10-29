@@ -1,0 +1,42 @@
+console.log("=== Using a WHILE Loop ===");
+let count = 1;
+
+while (count <= 5) {
+  console.log("Count is: " + count);
+  count++;
+}
+
+console.log("\n=== Using a FOR Loop ===");
+for (let i = 1; i <= 5; i++) {
+  console.log("Iteration number: " + i);
+}
+
+
+function checkNumber(num) {
+  if (num > 0) {
+    console.log(num + " is Positive");
+  } else if (num < 0) {
+    console.log(num + " is Negative");
+  } else {
+    console.log("The number is Zero");
+  }
+}
+
+
+function canVote(age) {
+  if (age >= 18) {
+    console.log("You are eligible to vote.");
+  } else {
+    console.log("You are not eligible to vote yet.");
+  }
+}
+
+
+console.log("\n=== Checking Numbers ===");
+checkNumber(10);
+checkNumber(-5);
+checkNumber(0);
+
+console.log("\n=== Checking Voting Eligibility ===");
+canVote(20);
+canVote(15);
